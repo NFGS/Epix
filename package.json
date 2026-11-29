@@ -23,8 +23,8 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "@sentry/react": "^11.8.0",
-    "@supabase/supabase-js": "^2.117.2",
+    "@sentry/react": "^11.4.0",
+    "@supabase/supabase-js": "^2.118.0",
     "@tanstack/react-query": "^5.104.1",
     "dexie": "^4.4.6",
     "dexie-react-hooks": "^4.4.0",
